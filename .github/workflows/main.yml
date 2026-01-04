@@ -1,4 +1,4 @@
-name: Vpsy
+name: RDP
 
 on:
   workflow_dispatch:
